@@ -29,5 +29,8 @@
   },
   "1.1.0": {
     "en": "new fix"
+  },
+  "1.1.1": {
+    "en": "New app image and device images that follow the Homey guidelines."
   }
 }
